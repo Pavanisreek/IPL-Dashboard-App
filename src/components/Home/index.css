@@ -1,0 +1,77 @@
+/* Write your CSS here */
+.con {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+  background-size: cover;
+  min-height: 100vh;
+}
+
+@media screen and (min-width: 768px) {
+  .con {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  }
+}
+
+.con1 {
+  width: 90%;
+  max-width: 600px;
+}
+
+@media screen and (min-width: 768px) {
+  .con1 {
+    max-width: 1110px;
+  }
+}
+
+.con11 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  width: 30px;
+  height: 45px;
+}
+
+@media screen and (min-width: 768px) {
+  .image {
+    width: 60px;
+    height: 95px;
+  }
+}
+
+.head {
+  font-family: 'Bree serif';
+  margin-left: 14px;
+  font-size: 35px;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+@media screen and (min-width: 768px) {
+  .head {
+    font-size: 72px;
+    margin-left: 20px;
+  }
+}
+
+.loader-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+}
+
+.ulCon {
+  text-decoration: none;
+  list-style-type: none;
+  padding-left: 0px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
